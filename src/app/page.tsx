@@ -1,9 +1,13 @@
-import { ModeToggle } from '@/components/toggleBottom'
+import Header from '@/components/Footer/header'
+import Introduction from '@/components/introduction/introduction'
+import Work from '@/components/work/work'
 import React from 'react'
 export default function Page() {
   return (
     <div>
-      <ModeToggle/>
+          <Header/>
+          <Introduction/>
+          <Work/>
     </div>
   )
 }

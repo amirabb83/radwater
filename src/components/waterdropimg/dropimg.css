@@ -1,0 +1,5 @@
+.glass{
+/* From https://css.glass */
+background: #1a07eb;
+background: linear-gradient(90deg, rgba(26, 7, 235, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}

@@ -1,3 +1,5 @@
+@import "tailwindcss/preflight";
+@tailwind utilities;
 @import "tailwindcss";
 @import "tw-animate-css";
 
@@ -44,6 +46,10 @@
 }
 
 :root {
+  --paleblue: #83b3ca;
+  --boldblue: #19719c;
+  --customgray: #5c5c68;
+  --customblack: #000013;
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -118,5 +124,17 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  @font-face {
+    font-family: "Vazir";
+    src: url("/public/fonts/Vazir.ttf");
+  }
+}
+@layer utilities {
+  .fade-out-bottom {
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  }
+  .font-vazir {
+    font-family: "Vazir";
   }
 }
